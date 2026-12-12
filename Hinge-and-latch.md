@@ -1,6 +1,6 @@
 *Hinge / latch*
 
-Every hinge and latch is held together by a bolt. Pick the **Bolt** size and **Bolt length**; all the other hinge and latch sizes scale from the bolt (M3 × 30 reproduces the original X1/P1 toolbox). Each hinge/latch pair takes 3 bolts: the hinge, the latch pivot, and the catch the latch hooks onto.
+Every hinge and latch is held together by a bolt. Pick the **Bolt** size and **Bolt length**; all the other hinge and latch sizes scale from the bolt (the default is M3 × 30). Each hinge/latch pair takes 3 bolts: the hinge, the latch pivot, and the catch the latch hooks onto.
 
 ![hinge top](https://raw.githubusercontent.com/Hyperion-3D-Labs/ParametricStorageBox/main/ParametricStorageBox/wiki/figures/hinge_top.svg)
 
