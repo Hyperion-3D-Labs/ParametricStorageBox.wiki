@@ -1,0 +1,1 @@
+Every number in the dialog is also saved as a User Parameter named `tb_…` (Modify › Change Parameters). The dialog reads them back the next time it opens, so you can tweak a value there and press OK to rebuild. Compartment layouts are saved with the design, not as parameters.
